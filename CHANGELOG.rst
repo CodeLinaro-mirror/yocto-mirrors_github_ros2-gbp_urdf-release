@@ -2,6 +2,9 @@
 Changelog for package urdf_parser_plugin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+2.16.0 (2026-12-23)
+-------------------
+
 2.15.0 (2026-12-11)
 -------------------
 * Remove deprecated urdf/model.h and urdf_parser_plugin/parser.h (`#64 <https://github.com/ros2/urdf/issues/64>`_)
