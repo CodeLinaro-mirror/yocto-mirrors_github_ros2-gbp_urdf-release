@@ -1,3 +1,28 @@
+## urdf (rolling) - 2.16.0-1
+
+The packages in the `urdf` repository were released into the `rolling` distro by running `/usr/bin/bloom-release -r rolling -t rolling -y --no-web --override-release-repository-push-url https://github.com/ros2-gbp/urdf-release.git urdf` on `Wed, 23 Dec 2026 19:08:51 -0000`
+
+These packages were released:
+- `urdf`
+- `urdf_parser_plugin`
+
+Version of package(s) in repository `urdf`:
+
+- upstream repository: https://github.com/ros2/urdf.git
+- release repository: https://github.com/ros2-gbp/urdf-release.git
+- rosdistro version: `2.15.0-1`
+- old version: `2.15.0-1`
+- new version: `2.16.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## urdf (rolling) - 2.15.0-1
 
 The packages in the `urdf` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling urdf --override-release-repository-push-url https://github.com/ros2-gbp/urdf-release.git -y --no-web` on `Fri, 11 Dec 2026 16:29:39 -0000`
